@@ -167,6 +167,8 @@ svdb_query:
     url: file:/projects/wp2/nobackup/Twist_Myeloid/ReferenceFiles/Poppy_references_files/250129_NextSeq/reference_files/svdb_cnv.vcf
 vep:
   vep_cache:
-    path: GRCh38/annotation/vep/VEP
+    include:
+    - 111_GRCh38
+    path: GRCh38/annotation/vep
     type: folder
-    url: file:/data/ref_genomes/VEP
+    url: file:/data/ref_genomes/VEP/homo_sapiens_merged
